@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ATELIER NOVA — Interiors Beyond Ordinary</title>
+  <meta name="description" content="ATELIER NOVA is a fictional premium interior design studio demonstration project.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-content">
+      <span class="loader-brand">ATELIER</span>
+      <span class="loader-nova">NOVA</span>
+      <div class="loader-bar"><span></span></div>
+      <small>INTERIORS · ARCHITECTURE · LIVING</small>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">
+      ATELIER <span>NOVA</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#journal">Journal</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+      <button class="saved-btn" id="savedBtn">
+        Saved <span id="savedCount">0</span>
+      </button>
+
+      <a href="#contact" class="nav-cta">Start a Project</a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow light">DESIGNING THE WAY YOU LIVE</p>
+
+        <h1>
+          Spaces with<br>
+          <em>a point of view.</em>
+        </h1>
+
+        <p>
+          ATELIER NOVA creates interiors that feel considered, personal
+          and impossible to forget.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-light">Explore Our Work <span>↘</span></a>
+          <a href="#contact" class="hero-text-link">Start a project →</a>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>NEW YORK · LONDON · EVERYWHERE</span>
+        <span>SCROLL TO EXPLORE ↓</span>
+      </div>
+    </section>
+
+    <!-- Intro -->
+    <section class="intro section">
+      <div class="intro-left reveal">
+        <span class="section-number">01</span>
+        <p class="eyebrow">OUR POINT OF VIEW</p>
+        <h2>
+          Good design is not<br>
+          decoration. <em>It's a feeling.</em>
+        </h2>
+      </div>
+
+      <div class="intro-right reveal">
+        <p class="large-copy">
+          We design homes and spaces around the people who inhabit them.
+          The result is a balance of architecture, emotion and everyday life.
+        </p>
+
+        <a href="#about" class="arrow-link">Discover our philosophy <span>→</span></a>
+      </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats" id="about">
+      <div class="stat reveal">
+        <strong data-target="180">0</strong><span>+</span>
+        <p>Spaces transformed</p>
+      </div>
+      <div class="stat reveal">
+        <strong data-target="12">0</strong><span>+</span>
+        <p>Years of ideas</p>
+      </div>
+      <div class="stat reveal">
+        <strong data-target="8">0</strong><span></span>
+        <p>Countries reached</p>
+      </div>
+      <div class="stat reveal">
+        <strong data-target="98">0</strong><span>%</span>
+        <p>Happy demo clients</p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects section" id="projects">
+
+      <div class="section-header reveal">
+        <div>
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2>Spaces that tell<br><em>their own story.</em></h2>
+        </div>
+
+        <p class="section-description">
+          A selection of fictional concepts created to demonstrate the
+          visual direction and capabilities of this portfolio project.
+        </p>
+      </div>
+
+      <!-- Filters -->
+      <div class="project-filters reveal">
+        <button class="filter active" data-filter="all">All Projects</button>
+        <button class="filter" data-filter="residential">Residential</button>
+        <button class="filter" data-filter="commercial">Commercial</button>
+        <button class="filter" data-filter="hospitality">Hospitality</button>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card reveal" data-category="residential">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85" alt="Modern living room design">
+            <button class="save-project" data-project="The Morrow Residence" aria-label="Save project">♡</button>
+          </div>
+          <div class="project-info">
+            <div>
+              <span>RESIDENTIAL · 2026</span>
+              <h3>The Morrow Residence</h3>
+            </div>
+            <button class="project-open" data-title="The Morrow Residence" data-description="A fictional residential concept exploring warm minimalism, natural textures and architectural light.">View Project ↗</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="commercial">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=85" alt="Modern commercial interior">
+            <button class="save-project" data-project="NOVA House" aria-label="Save project">♡</button>
+          </div>
+          <div class="project-info">
+            <div>
+              <span>COMMERCIAL · 2026</span>
+              <h3>NOVA House</h3>
+            </div>
+            <button class="project-open" data-title="NOVA House" data-description="A fictional workplace designed around creativity, collaboration and quiet moments of focus.">View Project ↗</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="hospitality">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85" alt="Luxury hospitality interior">
+            <button class="save-project" data-project="Casa Sol" aria-label="Save project">♡</button>
+          </div>
+          <div class="project-info">
+            <div>
+              <span>HOSPITALITY · 2025</span>
+              <h3>Casa Sol</h3>
+            </div>
+            <button class="project-open" data-title="Casa Sol" data-description="A fictional hospitality concept inspired by slow mornings, soft light and the feeling of being away.">View Project ↗</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="residential">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85" alt="Elegant bedroom design">
+            <button class="save-project" data-project="The Quiet House" aria-label="Save project">♡</button>
+          </div>
+          <div class="project-info">
+            <div>
+              <span>RESIDENTIAL · 2025</span>
+              <h3>The Quiet House</h3>
+            </div>
+            <button class="project-open" data-title="The Quiet House" data-description="A fictional home concept built around calm, texture and a softer approach to modern living.">View Project ↗</button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="center">
+        <button class="outline-btn" id="showMoreProjects">Explore More Concepts →</button>
+      </div>
+    </section>
+
+    <!-- Experience Banner -->
+    <section class="experience-banner">
+      <div class="experience-content reveal">
+        <p class="eyebrow light">THE NOVA APPROACH</p>
+        <h2>Designed slowly.<br><em>Experienced deeply.</em></h2>
+        <p>Because the spaces we remember aren't just beautiful. They make us feel something.</p>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services section" id="services">
+      <div class="section-header reveal">
+        <div>
+          <p class="eyebrow">WHAT WE DO</p>
+          <h2>From an idea to<br><em>every last detail.</em></h2>
+        </div>
+      </div>
+
+      <div class="service-list">
+        <article class="service reveal">
+          <span>01</span>
+          <div>
+            <h3>Interior Design</h3>
+            <p>Complete concepts that connect architecture, materials, furniture and atmosphere.</p>
+          </div>
+          <button>Explore →</button>
+        </article>
+
+        <article class="service reveal">
+          <span>02</span>
+          <div>
+            <h3>Home Styling</h3>
+            <p>The finishing layer that turns a well-designed room into a place that feels lived in.</p>
+          </div>
+          <button>Explore →</button>
+        </article>
+
+        <article class="service reveal">
+          <span>03</span>
+          <div>
+            <h3>Renovation Direction</h3>
+            <p>A clear creative vision to guide transformations from the first sketch to the final detail.</p>
+          </div>
+          <button>Explore →</button>
+        </article>
+
+        <article class="service reveal">
+          <span>04</span>
+          <div>
+            <h3>Furniture Curation</h3>
+            <p>Pieces selected for proportion, personality and the stories they bring into a room.</p>
+          </div>
+          <button>Explore →</button>
+        </article>
+
+        <article class="service reveal">
+          <span>05</span>
+          <div>
+            <h3>3D Visualization</h3>
+            <p>Explore an imagined space before it exists through detailed visual concepts.</p>
+          </div>
+          <button>Explore →</button>
+        </article>
+
+        <article class="service reveal">
+          <span>06</span>
+          <div>
+            <h3>Commercial Spaces</h3>
+            <p>Distinctive environments designed for brands, teams, guests and experiences.</p>
+          </div>
+          <button>Explore →</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Before After -->
+    <section class="transformation section">
+      <div class="section-header reveal">
+        <div>
+          <p class="eyebrow">TRANSFORMATION</p>
+          <h2>See the space.<br><em>Then imagine more.</em></h2>
+        </div>
+      </div>
+
+      <div class="before-after reveal" id="beforeAfter">
+        <img class="after-image" src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1600&q=85" alt="Fictional transformed interior">
+
+        <div class="before-wrap" id="beforeWrap">
+          <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1600&q=85" alt="Fictional original interior">
+        </div>
+
+        <div class="compare-line" id="compareLine">
+          <span>↔</span>
+        </div>
+      </div>
+
+      <p class="demo-note">Interactive visual demonstration using illustrative interior images.</p>
+    </section>
+
+    <!-- Process -->
+    <section class="process section" id="process">
+      <div class="process-heading reveal">
+        <span class="section-number">02</span>
+        <p class="eyebrow light">HOW WE WORK</p>
+        <h2>A thoughtful process,<br><em>without the noise.</em></h2>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-step reveal">
+          <span>01</span>
+          <h3>Discover</h3>
+          <p>We begin with conversations about your life, your routines and what matters to you.</p>
+        </article>
+
+        <article class="process-step reveal">
+          <span>02</span>
+          <h3>Design</h3>
+          <p>Ideas become layouts, materials, colors and a complete vision for your space.</p>
+        </article>
+
+        <article class="process-step reveal">
+          <span>03</span>
+          <h3>Create</h3>
+          <p>The vision moves into the real world with careful direction and attention to detail.</p>
+        </article>
+
+        <article class="process-step reveal">
+          <span>04</span>
+          <h3>Live</h3>
+          <p>The final chapter begins when the space becomes part of your everyday life.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Style Quiz -->
+    <section class="quiz section" id="quiz">
+      <div class="quiz-intro reveal">
+        <p class="eyebrow">A LITTLE EXPERIMENT</p>
+        <h2>What is your<br><em>design language?</em></h2>
+        <p>Answer a few questions and discover which fictional design direction feels closest to you.</p>
+      </div>
+
+      <div class="quiz-card reveal" id="quizCard">
+        <div id="quizContent">
+          <span class="quiz-progress">QUESTION 1 OF 3</span>
+          <h3>How do you want your home to feel?</h3>
+
+          <div class="quiz-options">
+            <button data-value="minimal">Calm and minimal</button>
+            <button data-value="luxury">Rich and expressive</button>
+            <button data-value="organic">Warm and natural</button>
+            <button data-value="creative">Unexpected and creative</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section class="team section">
+      <div class="section-header reveal">
+        <div>
+          <p class="eyebrow">THE STUDIO</p>
+          <h2>Different minds.<br><em>One shared obsession.</em></h2>
+        </div>
+      </div>
+
+      <div class="team-grid">
+
+        <article class="team-member reveal">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=85" alt="Fictional design team member">
+          <h3>Amelia Hart</h3>
+          <p>Creative Director</p>
+        </article>
+
+        <article class="team-member reveal">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=85" alt="Fictional design team member">
+          <h3>Julian Moore</h3>
+          <p>Lead Interior Designer</p>
+        </article>
+
+        <article class="team-member reveal">
+          <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=85" alt="Fictional design team member">
+          <h3>Noah Ellis</h3>
+          <p>Architectural Designer</p>
+        </article>
+
+        <article class="team-member reveal">
+          <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=800&q=85" alt="Fictional design team member">
+          <h3>Leah Moreau</h3>
+          <p>Material & Styling</p>
+        </article>
+
+      </div>
+
+      <p class="demo-note">All team members are fictional representations created for this portfolio demonstration.</p>
+    </section>
+
+    <!-- Inspiration Gallery -->
+    <section class="inspiration section">
+      <div class="section-header reveal">
+        <div>
+          <p class="eyebrow">INSPIRATION</p>
+          <h2>A collection of<br><em>beautiful beginnings.</em></h2>
+        </div>
+      </div>
+
+      <div class="inspiration-grid">
+        <img class="reveal" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85" alt="Interior inspiration">
+        <img class="reveal" src="https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=900&q=85" alt="Interior inspiration">
+        <img class="reveal" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Architecture inspiration">
+        <img class="reveal" src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=900&q=85" alt="Living space inspiration">
+        <img class="reveal" src="https://images.unsplash.com/photo-1617104678098-de229db51175?auto=format&fit=crop&w=900&q=85" alt="Modern interior inspiration">
+        <img class="reveal" src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=85" alt="Home inspiration">
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section">
+      <p class="eyebrow center">FICTIONAL CLIENT STORIES</p>
+
+      <div class="testimonial-stage reveal">
+        <button id="prevTestimonial" class="slider-btn">←</button>
+
+        <div class="testimonial-content">
+          <span class="big-quote">“</span>
+          <p id="testimonialText">
+            They didn't just design a room. They created a completely different way of experiencing home.
+          </p>
+          <strong id="testimonialName">— Evelyn & Marcus</strong>
+        </div>
+
+        <button id="nextTestimonial" class="slider-btn">→</button>
+      </div>
+
+      <p class="demo-note">Testimonials are fictional and included only to demonstrate the interface.</p>
+    </section>
+
+    <!-- Journal -->
+    <section class="journal section" id="journal">
+      <div class="section-header reveal">
+        <div>
+          <p class="eyebrow">FROM THE JOURNAL</p>
+          <h2>Ideas worth<br><em>bringing home.</em></h2>
+        </div>
+      </div>
+
+      <div class="journal-grid">
+        <article class="journal-card reveal">
+          <div class="journal-image">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85" alt="Interior journal article">
+          </div>
+          <span>DESIGN NOTES · 6 MIN READ</span>
+          <h3>Why quiet spaces are making a comeback</h3>
+          <button>Read concept →</button>
+        </article>
+
+        <article class="journal-card reveal">
+          <div class="journal-image">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" alt="Interior journal article">
+          </div>
+          <span>MATERIALS · 4 MIN READ</span>
+          <h3>The textures that make a room feel alive</h3>
+          <button>Read concept →</button>
+        </article>
+
+        <article class="journal-card reveal">
+          <div class="journal-image">
+            <img src="https://images.unsplash.com/photo-1617104678098-de229db51175?auto=format&fit=crop&w=1000&q=85" alt="Interior journal article">
+          </div>
+          <span>LIVING · 5 MIN READ</span>
+          <h3>Designing for the life you actually live</h3>
+          <button>Read concept →</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+
+      <div class="contact-intro reveal">
+        <p class="eyebrow light">LET'S MAKE SOMETHING LAST</p>
+        <h2>
+          Tell us what<br>
+          you're <em>imagining.</em>
+        </h2>
+        <p>Every project begins with a conversation.</p>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+
+        <div class="form-row">
+          <div class="field">
+            <label for="name">YOUR NAME</label>
+            <input id="name" type="text" placeholder="Name" required>
+          </div>
+
+          <div class="field">
+            <label for="email">EMAIL ADDRESS</label>
+            <input id="email" type="email" placeholder="you@example.com" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="projectType">PROJECT TYPE</label>
+            <select id="projectType" required>
+              <option value="">Select one</option>
+              <option>Residential</option>
+              <option>Commercial</option>
+              <option>Hospitality</option>
+              <option>Styling Consultation</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="budget">ESTIMATED BUDGET</label>
+            <select id="budget" required>
+              <option value="">Select range</option>
+              <option>Under $25,000</option>
+              <option>$25,000 — $75,000</option>
+              <option>$75,000 — $150,000</option>
+              <option>$150,000+</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="message">TELL US A LITTLE MORE</label>
+          <textarea id="message" rows="5" placeholder="What are you imagining?" required></textarea>
+        </div>
+
+        <button class="btn btn-light form-submit" type="submit">
+          Send Your Vision →
+        </button>
+
+        <div class="form-message" id="formMessage"></div>
+
+        <small>
+          This is a fictional portfolio demonstration. Messages are not sent to a real company.
+        </small>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Project Modal -->
+  <div class="modal" id="projectModal">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">×</button>
+      <span>PROJECT CONCEPT</span>
+      <h2 id="modalTitle">Project</h2>
+      <p id="modalDescription"></p>
+      <small>This is a fictional project concept created for demonstration purposes.</small>
+    </div>
+  </div>
+
+  <!-- Saved Projects Panel -->
+  <aside class="saved-panel" id="savedPanel">
+    <div class="saved-header">
+      <h3>Saved Inspiration</h3>
+      <button id="closeSaved">×</button>
+    </div>
+
+    <div id="savedList" class="saved-list">
+      <p>No projects saved yet.</p>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-main">
+      <a href="#home" class="footer-logo">ATELIER <span>NOVA</span></a>
+
+      <div class="footer-links">
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#journal">Journal</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-info">
+        <p>DESIGNED FOR BEAUTIFUL LIVING</p>
+        <p>© 2026 ATELIER NOVA — FICTIONAL PORTFOLIO PROJECT</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
